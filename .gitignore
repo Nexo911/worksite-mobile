@@ -1,0 +1,6 @@
+.openclaw/
+node_modules/
+worksite/node_modules/
+__pycache__/
+*.log
+.env

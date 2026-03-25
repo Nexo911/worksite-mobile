@@ -1,0 +1,15 @@
+{
+  "name": "worksite-mobile",
+  "version": "1.0.0",
+  "description": "Landing page built with Node.js + Express for mobile-friendly work portfolio.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": ["node","express","mobile","responsive","landing"],
+  "author": "Nexx",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.3"
+  }
+}

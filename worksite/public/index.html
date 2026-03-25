@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bandera de Trabajo — Siempre en Movimiento</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="hero">
+      <div class="hero__content">
+        <p class="tag">listo para tu jornada creativa</p>
+        <h1>Construyamos espacios vivos, listos para tu móvil.</h1>
+        <p class="lead">
+          Una vitrina de trabajo, fotos y energía para tu equipo. Pensado para verse impecable en el celular, con secciones rápidas y tonos que transmiten ánimo.
+        </p>
+        <div class="hero__actions">
+          <a class="btn primary" href="#galeria">Ver fotos de faena</a>
+          <a class="btn ghost" href="#contacto">Listo para subir</a>
+        </div>
+      </div>
+      <div class="hero__card">
+        <p>Agenda de hoy</p>
+        <h2>Campus de alto voltaje</h2>
+        <p class="hero__detail">3 equipos, 5 fotos nuevas, publicación en 24h.</p>
+      </div>
+    </header>
+
+    <main>
+      <section id="servicios" class="grid">
+        <article>
+          <h3>Fotografía en movimiento</h3>
+          <p>Curamos imágenes con luz natural y acción para retratar tu trabajo, desde talleres hasta oficinas conectadas.</p>
+        </article>
+        <article>
+          <h3>Mensajes en tono alto</h3>
+          <p>Copy corto, directo y con ánimo para que tu sitio hable con voz enérgica y positiva.</p>
+        </article>
+        <article>
+          <h3>Optimizado para móviles</h3>
+          <p>Todo pensado para 5"–7" pulgadas: tipografías legibles, CTA visibles y navegación sin scroll pesado.</p>
+        </article>
+      </section>
+
+      <section class="gallery" id="galeria">
+        <div class="gallery__hero">
+          <p class="tag">Galería rápida</p>
+          <h2>Fotos de trabajo que cuentan historias</h2>
+          <p>Imágenes frescas de espacios reales, listas para subir a tus redes o compartir con clientes.</p>
+        </div>
+        <div class="gallery__grid">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=800&q=80" alt="Equipo colaborando" loading="lazy">
+            <figcaption>Equipo creativo en plena sesión.</figcaption>
+          </figure>
+          <figure>
+            <img src="https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?auto=format&fit=crop&w=800&q=80" alt="Escritorio iluminado" loading="lazy">
+            <figcaption>Estación de trabajo lista para el día.</figcaption>
+          </figure>
+          <figure>
+            <img src="https://images.unsplash.com/photo-1488998527040-85054a85150e?auto=format&fit=crop&w=800&q=80" alt="Reunión en sala moderna" loading="lazy">
+            <figcaption>Sala con enfoque colaborativo.</figcaption>
+          </figure>
+          <figure>
+            <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=800&q=80" alt="Manos trabajando con notas" loading="lazy">
+            <figcaption>Manos anotando ideas con energía.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="cta" id="contacto">
+        <div>
+          <p class="tag">Listo para publicar</p>
+          <h2>Subelo hoy mismo</h2>
+          <p>Conecta tus fotos, agrega textos y publica desde el teléfono; la plantilla está lista y solo necesita tus archivos.</p>
+        </div>
+        <a class="btn primary" href="mailto:contacto@trabajoactivo.com">Envíame las fotos</a>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; <span id="year"></span> BanWork Studio · Navegación rápida · Hecho para móviles.</p>
+      <p class="footer__link">¿Necesitas otro color o plantilla? Escríbeme.</p>
+    </footer>
+
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
